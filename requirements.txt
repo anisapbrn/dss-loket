@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+joblib
+numpy
+scikit-learn
+holidays
+streamlit-option-menu
