@@ -437,7 +437,7 @@ if pilihan == "Prediksi":
             return peta.get(val, "")
 
         st.dataframe(
-            tabel_tampil.style.applymap(warna_baris, subset=['Rekomendasi Operasional']),
+            tabel_tampil.style.map(warna_baris, subset=['Rekomendasi Operasional']),
             use_container_width=True, hide_index=True
         )
 
