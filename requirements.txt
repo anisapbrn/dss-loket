@@ -6,5 +6,4 @@ numpy
 scikit-learn
 holidays
 streamlit-option-menu
-Jinja2
 matplotlib
